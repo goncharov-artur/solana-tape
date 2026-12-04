@@ -3,7 +3,7 @@
 A public statistics page for the Solana network, drawn like a chart recorder: the data is
 ink on paper, the ink fades as the paper ages, and an outlier makes the pen press harder.
 
-**Live page:** https://smirnov-artur.github.io/solana-tape/
+**Live page:** https://goncharov-artur.github.io/solana-tape/
 **Raw data:** [`data/latest.json`](data/latest.json) — one file, plain JSON, readable without the page.
 
 Everything is read-only. The collector calls public endpoints that require no key, and the
@@ -80,7 +80,7 @@ changes what you are looking at.
 ## Running it
 
 ```bash
-git clone https://github.com/smirnov-artur/solana-tape
+git clone https://github.com/goncharov-artur/solana-tape
 cd solana-tape
 
 python scripts/collect.py            # collect and write data/

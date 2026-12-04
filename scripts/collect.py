@@ -31,7 +31,7 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 HISTORY = os.path.join(DATA, "history")
-USER_AGENT = "solana-tape/1.0 (+https://github.com/smirnov-artur/solana-tape)"
+USER_AGENT = "solana-tape/1.0 (+https://github.com/goncharov-artur/solana-tape)"
 
 LAMPORTS = 1_000_000_000
 SLOT_TARGET_MS = 400  # Solana's design target, used only for the "vs target" reading
